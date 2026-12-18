@@ -5,6 +5,7 @@
 [![Playnite 10+](https://img.shields.io/badge/Playnite-10%2B-blue?style=flat-square)](https://playnite.link)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-Support-F16061?style=flat-square&logo=ko-fi&logoColor=white)](https://ko-fi.com/goover)
+[![Discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=flat-square&logo=discord&logoColor=white)](https://dsc.gg/goover)
 [![Crowdin](https://badges.crowdin.net/quicksearch-for-playnite/localized.svg)](https://crowdin.com/project/quicksearch-for-playnite)
 
 > **QuickSearchNG** is a lightning-fast search extension for the [Playnite](https://playnite.link/ "Playnite - video game library manager") video game library manager that adds a global or in-app search window with fuzzy matching, acronym search, store deal lookups, and deep extension integration.
@@ -12,7 +13,7 @@
 > Originally created as [QuickSearch](https://github.com/felixkmh/QuickSearch-for-Playnite) by felixkmh, now modernized, secured, and actively maintained as **QuickSearchNG** by [gOOvER](https://github.com/gOOvER).
 
 🌐 **Official Showcase & Direct Downloads**: [https://playnite.goover.dev/](https://playnite.goover.dev/)  
-[GitHub Repository](https://github.com/gOOvER/Playnite-QuickSearch) | [Issue Tracker](https://github.com/gOOvER/Playnite-QuickSearch/issues)
+[GitHub Repository](https://github.com/gOOvER/Playnite-QuickSearch) | [Issue Tracker](https://github.com/gOOvER/Playnite-QuickSearch/issues) | [Discord](https://dsc.gg/goover)
 
 ---
 
@@ -58,6 +59,7 @@
 
 If you enjoy QuickSearchNG and want to support its ongoing development, feel free to support on Ko-fi:
 
+[![Discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://dsc.gg/goover)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20gOOvER-F16061?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/goover)
 
 Direct link: [https://ko-fi.com/goover](https://ko-fi.com/goover)
