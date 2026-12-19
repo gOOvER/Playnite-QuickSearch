@@ -64,6 +64,10 @@ namespace QuickSearch
 
         private void SearchResult_DataContextChanged(object sender, DependencyPropertyChangedEventArgs e)
         {
+            if (e.OldValue is Models.Candidate oldCandidate)
+            {
+                oldCandidate.PropertyChanged -= Candidate_PropertyChanged;
+            }
             AlwaysExpand = SearchPlugin.Instance.Settings.ExpandAllItems;
             Seperator.Height = SearchPlugin.Instance.Settings.ShowSeperator ? 5 : 0;
             TopLeftCollapsed.Inlines.Clear();

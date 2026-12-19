@@ -5,6 +5,15 @@ All notable changes to the "QuickSearch-NG" extension will be documented in this
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Fixed
+- **Global Hotkey Unregister Bug**: Fixed inverted boolean assignment in `UnregisterGlobalHotkey()` so global hotkeys can be properly re-registered after settings changes.
+- **Lucene `Directory` Leak on Shutdown**: Fixed `searchItemSources?.Values.OfType<GameSearchSource>()` in `OnApplicationStopped()` so `GameSearchSource.LuceneDirectory` is properly disposed.
+- **Broken Sort Comparator & Null Crash**: Fixed `LuceneSearchViewModel` comparator returning `-1` instead of `name` when `InstallationStatusFirst == false`, and added null-safe string comparisons for `TopLeft` and `BottomLeft`.
+- **Recycled UI Event Leak**: Unsubscribed `Candidate.PropertyChanged` from `e.OldValue` in `SearchResult_DataContextChanged` to prevent memory leaks in virtualized result lists.
+- **Null Guard on `OnSettingsChanged`**: Added null-conditional checks on `mainWindow?.Dispatcher`.
+
 ## [1.0.0] - 2026-10-06
 
 ### Added

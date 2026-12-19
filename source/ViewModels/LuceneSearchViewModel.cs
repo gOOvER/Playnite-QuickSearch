@@ -965,7 +965,7 @@ namespace QuickSearch.ViewModels
                     {
                         if (name != 0)
                         {
-                            return -1;
+                            return name;
                         }
                         else if (hidden != 0)
                         {
@@ -991,13 +991,13 @@ namespace QuickSearch.ViewModels
                 return bIsGame.CompareTo(aIsGame);
             }
 
-            var topLeftComparison = a.TopLeft.CompareTo(b.TopLeft);
+            var topLeftComparison = string.Compare(a.TopLeft, b.TopLeft, StringComparison.Ordinal);
             if (topLeftComparison != 0)
             {
                 return topLeftComparison;
             }
 
-            var bottomLeftComparison = a.BottomLeft.CompareTo(b.BottomLeft);
+            var bottomLeftComparison = string.Compare(a.BottomLeft, b.BottomLeft, StringComparison.Ordinal);
             if (bottomLeftComparison != 0)
             {
                 return bottomLeftComparison;

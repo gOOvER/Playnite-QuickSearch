@@ -171,7 +171,10 @@ namespace QuickSearch
                     var handle = mainWindowHandle;
                     var success = HotkeyHelper.UnregisterHotKey(handle, HOTKEY_ID);
                     source.RemoveHook(GlobalHotkeyCallback);
-                    globalHotkeyRegistered = success ? success : globalHotkeyRegistered;
+                    if (success)
+                    {
+                        globalHotkeyRegistered = false;
+                    }
                     return success;
                 }
                 catch (Exception ex)
@@ -185,7 +188,7 @@ namespace QuickSearch
         private void OnSettingsChanged(SearchSettings newSettings, SearchSettings oldSettings)
         {
             var window = mainWindow;
-            window.Dispatcher.Invoke(() => {
+            window?.Dispatcher?.Invoke(() => {
                 if (searchWindow != null)
                 {
                     searchWindow.WindowGrid.Width = newSettings.SearchWindowWidth;
@@ -1019,7 +1022,7 @@ namespace QuickSearch
 
         public override void OnApplicationStopped(OnApplicationStoppedEventArgs args)
         {
-            var gameSearchSource = searchItemSources?.OfType<GameSearchSource>().FirstOrDefault();
+            var gameSearchSource = searchItemSources?.Values.OfType<GameSearchSource>().FirstOrDefault();
 
             gameSearchSource?.LuceneDirectory?.Dispose();
             luceneSearchViewModel?.indexDir?.Dispose();

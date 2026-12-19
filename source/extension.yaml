@@ -1,7 +1,7 @@
 Id: goover_QuickSearchNG_Plugin
 Name: QuickSearchNG
 Author: gOOvER
-Version: 1.0.0
+Version: 1.0.1
 Module: QuickSearch.dll
 Type: GenericPlugin
 Icon: QuickSearch.png
