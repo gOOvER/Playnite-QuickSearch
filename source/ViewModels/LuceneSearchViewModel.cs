@@ -1,4 +1,4 @@
-﻿using QuickSearch.SearchItems;
+using QuickSearch.SearchItems;
 using System;
 using System.Collections.Generic;
 using System.Collections.ObjectModel;
