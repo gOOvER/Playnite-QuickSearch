@@ -1,5 +1,5 @@
 Id: goover_QuickSearchNG_Plugin
-Name: QuickSearchNG
+Name: QuickSearch Reforged
 Author: gOOvER
 Version: 1.0.1
 Module: QuickSearch.dll
@@ -7,10 +7,10 @@ Type: GenericPlugin
 Icon: QuickSearch.png
 Links:
   - Name: Website
-    Url: https://playnite.goover.dev
+    Url: https://niteforge.dev
   - Name: GitHub
-    Url: https://github.com/gOOvER/Playnite-QuickSearch
+    Url: https://github.com/NiteForge/QuickSearch
   - Name: Issues
-    Url: https://github.com/gOOvER/Playnite-QuickSearch/issues
+    Url: https://github.com/NiteForge/QuickSearch/issues
   - Name: Ko-fi
     Url: https://ko-fi.com/goover

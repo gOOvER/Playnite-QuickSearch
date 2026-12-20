@@ -1,7 +1,7 @@
 # QuickSearchNG for Playnite
 
-[![GitHub release (latest by date)](https://img.shields.io/github/v/release/gOOvER/Playnite-QuickSearch?style=flat-square)](https://github.com/gOOvER/Playnite-QuickSearch/releases)
-[![Website](https://img.shields.io/badge/playnite.goover.dev-Showcase%20%26%20Downloads-ea8024?style=flat-square&logo=googlechrome&logoColor=white)](https://playnite.goover.dev)
+[![GitHub release (latest by date)](https://img.shields.io/github/v/release/gOOvER/Playnite-QuickSearch?style=flat-square)](https://github.com/NiteForge/QuickSearch/releases)
+[![Website](https://img.shields.io/badge/niteforge.dev-Showcase%20%26%20Downloads-ea8024?style=flat-square&logo=googlechrome&logoColor=white)](https://niteforge.dev)
 [![Playnite 10+](https://img.shields.io/badge/Playnite-10%2B-blue?style=flat-square)](https://playnite.link)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-Support-F16061?style=flat-square&logo=ko-fi&logoColor=white)](https://ko-fi.com/goover)
@@ -12,8 +12,8 @@
 >
 > Originally created as [QuickSearch](https://github.com/felixkmh/QuickSearch-for-Playnite) by felixkmh, now modernized, secured, and actively maintained as **QuickSearchNG** by [gOOvER](https://github.com/gOOvER).
 
-🌐 **Official Showcase & Direct Downloads**: [https://playnite.goover.dev/](https://playnite.goover.dev/)  
-[GitHub Repository](https://github.com/gOOvER/Playnite-QuickSearch) | [Issue Tracker](https://github.com/gOOvER/Playnite-QuickSearch/issues) | [Discord](https://dsc.gg/goover)
+🌐 **Official Showcase & Direct Downloads**: [https://niteforge.dev/](https://niteforge.dev/)  
+[GitHub Repository](https://github.com/NiteForge/QuickSearch) | [Issue Tracker](https://github.com/NiteForge/QuickSearch/issues) | [Discord](https://dsc.gg/goover)
 
 ---
 
@@ -49,7 +49,7 @@
 
 ## 📥 Installation
 
-1. Download the latest `goover_QuickSearchNG_Plugin_*.pext` package from [Releases](https://github.com/gOOvER/Playnite-QuickSearch/releases) or [playnite.goover.dev](https://playnite.goover.dev/).
+1. Download the latest `goover_QuickSearchNG_Plugin_*.pext` package from [Releases](https://github.com/NiteForge/QuickSearch/releases) or [niteforge.dev](https://niteforge.dev/).
 2. In Playnite, drag and drop the `.pext` file into the main window (or use **Main Menu > Add-ons > Install from file...**).
 3. Restart Playnite when prompted.
 
